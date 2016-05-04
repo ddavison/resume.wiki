@@ -1,1 +1,1 @@
-See the [Installation Guide](https://github.com/ddavison/resume/wiki/Installation_Guide) in order to compile the resume using LaTeX.
+See the [Installation Guide](https://github.com/ddavison/resume/wiki/Installation-Guide) in order to compile the resume using LaTeX.
